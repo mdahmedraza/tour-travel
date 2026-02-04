@@ -1,0 +1,9 @@
+.parent {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  position: relative;
+  top: -65px;   /* lifts up */
+  z-index: 2;   /* ensures visibility */
+}

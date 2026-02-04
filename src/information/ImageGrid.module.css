@@ -1,0 +1,32 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.box {
+  width: 100%;
+  height: 200px;              /* change height if needed */
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         /* image covers full box */
+  display: block;
+}
+
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

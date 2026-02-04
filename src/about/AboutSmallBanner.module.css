@@ -1,0 +1,22 @@
+
+.small_banner {
+  width: 100%;
+  height: 400px;
+  background-image: url("../assets/motherteressa.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.small_banner h3 {
+  font-family: Yesteryear;
+font-weight: 400;
+font-size: 157.43px;
+line-height: 223.68px;
+letter-spacing: 0%;
+color: #FFFFFF;
+}

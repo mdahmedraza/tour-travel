@@ -1,0 +1,114 @@
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: transparent;
+  transition: 0.3s ease;
+}
+
+.scrolled {
+  background: rgba(20, 20, 20, 0.75);
+  backdrop-filter: blur(6px);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  gap: 36px;
+  align-items: center;
+}
+
+.navItem {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 6px;
+}
+
+/* ACTIVE UNDERLINE (IMPORTANT FIX) */
+.active::after {
+  content: "";
+  position: absolute;
+  width: 28px;
+  height: 3px;
+  background: #ff6b4a;
+  bottom: 0;
+  left: 0;
+  border-radius: 2px;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: relative;
+}
+
+.arrow {
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+/* EXACT BOX */
+.dropdownMenu {
+  position: absolute;
+  top: 42px;
+  left: -20px;
+  background: rgba(200, 200, 200, 0.9);
+  border-radius: 18px;
+  padding: 18px 22px;
+  min-width: 230px;
+  display: none;
+}
+
+/* Arrow on top */
+.dropdownMenu::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 40px;
+  width: 20px;
+  height: 20px;
+  background: rgba(200, 200, 200, 0.9);
+  transform: rotate(45deg);
+}
+
+.dropdown:hover .dropdownMenu {
+  display: block;
+}
+
+.dropdownMenu span {
+  display: block;
+  padding: 10px 0;
+  font-size: 15px;
+  color: white;
+  cursor: pointer;
+}
+
+/* CTA */
+.cta {
+  background: #ff6b4a;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+

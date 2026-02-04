@@ -1,0 +1,26 @@
+.parent{
+    width: 100%;
+    padding: 5rem 20px;
+}
+
+.parent p {
+    font-family: Poppins;
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 10%;
+text-transform: uppercase;
+color: #DF6951;
+text-align: center;
+}
+
+.parent h3 {
+    font-family: Volkhov;
+font-weight: 700;
+font-size: 50px;
+line-height: 71.04px;
+letter-spacing: 0%;
+color: #181E4B;
+text-align: center;
+margin-bottom: 30px;
+}

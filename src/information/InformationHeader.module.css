@@ -1,0 +1,72 @@
+
+
+.first {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.first h3 {
+    font-family: Volkhov;
+font-weight: 700;
+font-size: 31.62px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: #181E4B;
+margin-right: 30px;
+}
+
+.first p {
+    font-family: Poppins;
+font-weight: 500;
+font-size: 29.03px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: capitalize;
+color: #DF6951;
+}
+
+.first span {
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: capitalize;
+color: #7D7D7D
+}
+
+.second {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.stars {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.second p {
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+line-height: 26px;
+letter-spacing: 0%;
+text-align: center;
+color: #5E6282;
+}
+
+.third{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 26px;
+letter-spacing: 0%;
+color: #000;
+}

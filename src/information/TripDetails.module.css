@@ -1,0 +1,51 @@
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: sans-serif;
+  margin: 40px 0px;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.label {
+  width: 220px;
+  font-family: Poppins;
+font-weight: 700;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 10%;
+text-transform: capitalize;
+color: #DF6951;
+}
+
+.value {
+  font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 26px;
+letter-spacing: 0%;
+color: #000;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+}
+
+.list span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #111;
+  font-size: 14px;
+}
+
+.list svg {
+  font-size: 18px;
+}

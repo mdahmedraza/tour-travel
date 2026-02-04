@@ -1,0 +1,26 @@
+
+
+.parent {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 3rem 20px;
+    background-color: #F8F8F8;
+}
+
+.child {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.child p {
+    font-family: Poppins;
+font-weight: 700;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 10%;
+text-transform: capitalize;
+color: #343434;
+}
